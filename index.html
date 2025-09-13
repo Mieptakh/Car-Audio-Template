@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spesialis audio mobil profesional - Pemasangan, custom sound system, dan perbaikan audio mobil berkualitas dengan garansi resmi. Pengalaman berkendara lebih berkesan.">
+  <meta name="keywords" content="audio mobil, sound system mobil, pemasangan audio mobil, custom audio mobil, speaker mobil, subwoofer mobil, upgrade audio mobil">
+  <meta name="author" content="Audio Mobil Specialist">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://audiomobilspesialis.com/">
+  <meta property="og:title" content="Audio Mobil Specialist - Upgrade Suara Kendaraan Anda">
+  <meta property="og:description" content="Spesialis audio mobil profesional dengan layanan lengkap dan bergaransi.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1581276879432-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://audiomobilspesialis.com/">
+  <meta property="twitter:title" content="Audio Mobil Specialist - Upgrade Suara Kendaraan Anda">
+  <meta property="twitter:description" content="Spesialis audio mobil profesional dengan layanan lengkap dan bergaransi.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1581276879432-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔊</text></svg>">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Audio Mobil Specialist",
+    "image": "https://images.unsplash.com/photo-1581276879432-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "description": "Spesialis audio mobil profesional dengan layanan lengkap dan bergaransi.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Contoh Alamat No. 123",
+      "addressLocality": "Jakarta",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12345"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-6.200000",
+      "longitude": "106.816666"
+    },
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "telephone": "+6281234567890",
+    "priceRange": "Rp 1.500.000 - Rp 10.000.000",
+    "serviceType": "Audio Mobil Installation & Repair"
+  }
+  </script>
+  
+  <title>Audio Mobil Specialist - Upgrade Suara Kendaraan Anda | Bergaransi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1a56db',
+            secondary: '#f59e0b',
+            accent: '#dc2626'
+          },
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://blog-media.lifepal.co.id/app/uploads/sites/3/2021/11/26225359/service-audio-mobil.jpg') no-repeat center center/cover;
+    }
+    .feature-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4rem;
+      height: 4rem;
+      margin-bottom: 1rem;
+      border-radius: 50%;
+      background-color: #1a56db;
+      color: white;
+    }
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: #FFF;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 3px #999;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="sticky-nav bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center">
+          <span class="text-2xl font-bold text-primary">AUDIO<span class="text-secondary">MOBIL</span></span>
+        </div>
+        <div class="hidden md:flex space-x-10">
+          <a href="#layanan" class="hover:text-primary transition">Layanan</a>
+          <a href="#harga" class="hover:text-primary transition">Harga</a>
+          <a href="#testimoni" class="hover:text-primary transition">Testimoni</a>
+          <a href="#galeri" class="hover:text-primary transition">Galeri</a>
+          <a href="#kontak" class="hover:text-primary transition">Kontak</a>
+        </div>
+        <div class="md:hidden">
+          <button id="menu-btn" class="text-gray-500 hover:text-primary focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="#layanan" class="block py-2 hover:text-primary transition">Layanan</a>
+        <a href="#harga" class="block py-2 hover:text-primary transition">Harga</a>
+        <a href="#testimoni" class="block py-2 hover:text-primary transition">Testimoni</a>
+        <a href="#galeri" class="block py-2 hover:text-primary transition">Galeri</a>
+        <a href="#kontak" class="block py-2 hover:text-primary transition">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-bg bg-cover bg-center text-white">
+    <div class="max-w-6xl mx-auto px-6 py-32 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">Spesialis Audio Mobil Terpercaya Sejak 2015</h1>
+      <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Tingkatkan pengalaman berkendara Anda dengan sound system berkualitas profesional. Lebih dari 2.000 pelanggan telah mempercayakan audio mobil mereka kepada kami.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20konsultasi%20audio%20mobil" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-semibold shadow-lg transition duration-300">
+          <i class="fab fa-whatsapp mr-2"></i> Konsultasi Gratis
+        </a>
+        <a href="#layanan" class="bg-white hover:bg-gray-100 text-primary px-8 py-4 rounded-full text-lg font-semibold shadow-lg transition duration-300">
+          Lihat Layanan
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Keunggulan -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div class="p-6">
+          <div class="feature-icon">
+            <i class="fas fa-tools text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Teknisi Berpengalaman</h3>
+          <p class="text-gray-600">Ditangani oleh teknisi bersertifikat dengan pengalaman lebih dari 8 tahun</p>
+        </div>
+        <div class="p-6">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Garansi 1 Tahun</h3>
+          <p class="text-gray-600">Semua instalasi dilengkapi dengan garansi resmi hingga 1 tahun</p>
+        </div>
+        <div class="p-6">
+          <div class="feature-icon">
+            <i class="fas fa-medal text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Produk Berkualitas</h3>
+          <p class="text-gray-600">Hanya menggunakan produk original dan berkualitas tinggi</p>
+        </div>
+        <div class="p-6">
+          <div class="feature-icon">
+            <i class="fas fa-truck text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Gratis Antar-Jemput</h3>
+          <p class="text-gray-600">Untuk area Jakarta dan sekitarnya (syarat dan ketentuan berlaku)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layanan -->
+  <section id="layanan" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Layanan Profesional Kami</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Kami menyediakan berbagai layanan komprehensif untuk semua kebutuhan audio mobil Anda</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition duration-300">
+          <div class="text-primary text-4xl mb-4">
+            <i class="fas fa-music"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Pemasangan Audio Standard</h3>
+          <p class="text-gray-600 mb-4">Instalasi profesional untuk berbagai jenis kendaraan dengan komponen berkualitas.</p>
+          <ul class="text-gray-600 space-y-2">
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Pemasangan speaker depan-belakang</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Install head unit modern</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Kabel management rapi</span>
+            </li>
+          </ul>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition duration-300">
+          <div class="text-primary text-4xl mb-4">
+            <i class="fas fa-sliders-h"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Custom Sound System</h3>
+          <p class="text-gray-600 mb-4">Desain audio sesuai selera dan kebutuhan spesifik Anda.</p>
+          <ul class="text-gray-600 space-y-2">
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Custom box subwoofer</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Amplifier setup & tuning</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Sound proofing khusus</span>
+            </li>
+          </ul>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition duration-300">
+          <div class="text-primary text-4xl mb-4">
+            <i class="fas fa-wrench"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Perbaikan & Troubleshooting</h3>
+          <p class="text-gray-600 mb-4">Perbaikan audio mobil & tuning untuk kualitas suara maksimal.</p>
+          <ul class="text-gray-600 space-y-2">
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Diagnosis masalah audio</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Perbaikan kabel dan komponen</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+              <span>Optimalisasi sound system</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Harga -->
+  <section id="harga" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Paket Harga Terjangkau</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Berbagai pilihan paket sesuai kebutuhan dan budget Anda</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-200 hover:border-primary transition duration-300">
+          <div class="text-center">
+            <h3 class="text-2xl font-semibold mb-4">Paket Basic</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">Rp 1.500.000</span>
+            </div>
+            <ul class="text-left space-y-3 mb-8">
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>2 Pasang Speaker Standard</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Head Unit Single DIN</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Pemasangan Profesional</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Garansi 6 Bulan</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20Paket%20Basic" class="block bg-gray-200 hover:bg-gray-300 text-gray-800 py-3 rounded-lg font-semibold transition duration-300">Pilih Paket</a>
+          </div>
+        </div>
+        
+        <div class="bg-primary text-white p-8 rounded-2xl shadow-lg transform scale-105 relative">
+          <div class="absolute -top-4 left-0 right-0">
+            <span class="bg-secondary text-white text-sm font-bold px-4 py-1 rounded-full">POPULER</span>
+          </div>
+          <div class="text-center">
+            <h3 class="text-2xl font-semibold mb-4">Paket Premium</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">Rp 3.500.000</span>
+            </div>
+            <ul class="text-left space-y-3 mb-8">
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-300 mt-1 mr-2"></i>
+                <span>4 Speaker High Quality</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-300 mt-1 mr-2"></i>
+                <span>Head Unit Double DIN Touchscreen</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-300 mt-1 mr-2"></i>
+                <span>Subwoofer 10" dengan Box</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-300 mt-1 mr-2"></i>
+                <span>Amplifier 4 Channel</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-300 mt-1 mr-2"></i>
+                <span>Garansi 1 Tahun</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20Paket%20Premium" class="block bg-secondary hover:bg-yellow-500 text-white py-3 rounded-lg font-semibold transition duration-300">Pilih Paket</a>
+          </div>
+        </div>
+        
+        <div class="bg-gray-50 p-8 rounded-2xl shadow-lg border border-gray-200 hover:border-primary transition duration-300">
+          <div class="text-center">
+            <h3 class="text-2xl font-semibold mb-4">Paket Custom</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">Custom</span>
+            </div>
+            <ul class="text-left space-y-3 mb-8">
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Konsultasi Kebutuhan Audio</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Desain Sistem Sesuai Permintaan</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Pemilihan Komponen Terbaik</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Instalasi oleh Master Technician</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Garansi hingga 2 Tahun</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Saya%20ingin%20konsultasi%20Paket%20Custom" class="block bg-gray-800 hover:bg-black text-white py-3 rounded-lg font-semibold transition duration-300">Konsultasi Gratis</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-12 text-center">
+        <p class="text-gray-600">* Harga dapat berubah sesuai dengan jenis kendaraan dan ketersediaan komponen</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section id="testimoni" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Apa Kata Pelanggan Kami?</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Lebih dari 2.000 pelanggan telah mempercayakan audio mobil mereka kepada kami</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="flex items-center text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <p class="mb-4 text-gray-600">"Suaranya mantap banget! Rasanya kayak di konser tiap di jalan. Teknisinya ramah dan profesional. Hasilnya rapi sekali."</p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gray-300 rounded-full mr-3 overflow-hidden">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Andi">
+            </div>
+            <div>
+              <h4 class="font-semibold">Andi Wijaya</h4>
+              <p class="text-sm text-gray-500">Toyota Avanza</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="flex items-center text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <p class="mb-4 text-gray-600">"Pelayanan cepat, hasil rapi, harga sesuai. Sangat puas dengan hasilnya. Garansinya juga membuat saya merasa aman."</p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gray-300 rounded-full mr-3 overflow-hidden">
+              <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Budi">
+            </div>
+            <div>
+              <h4 class="font-semibold">Budi Santoso</h4>
+              <p class="text-sm text-gray-500">Honda Jazz</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="flex items-center text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+          <p class="mb-4 text-gray-600">"Custom sesuai request, hasilnya melebihi ekspektasi. Sound system-nya bikin nagih dan tidak ingin berhenti berkendara."</p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-gray-300 rounded-full mr-3 overflow-hidden">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Rina">
+            </div>
+            <div>
+              <h4 class="font-semibold">Rina Darmawan</h4>
+              <p class="text-sm text-gray-500">Suzuki Ertiga</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Partner -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Brand Terpercaya</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Kami bekerja sama dengan brand audio ternama untuk memastikan kualitas terbaik</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+        <div class="flex justify-center">
+          <img src="https://logo.clearbit.com/pioneer.com" alt="Pioneer" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+        </div>
+        <div class="flex justify-center">
+          <img src="https://logo.clearbit.com/jvc.com" alt="JVC" class="h-10 grayscale hover:grayscale-0 transition duration-300">
+        </div>
+        <div class="flex justify-center">
+          <img src="https://logo.clearbit.com/sony.com" alt="Sony" class="h-10 grayscale hover:grayscale-0 transition duration-300">
+        </div>
+        <div class="flex justify-center">
+          <img src="https://logo.clearbit.com/alpine.com" alt="Alpine" class="h-8 grayscale hover:grayscale-0 transition duration-300">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Galeri Proyek Kami</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Lihat hasil instalasi audio mobil yang telah kami kerjakan</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-xl overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+          <img src="https://imgx.gridoto.com/crop/0x0:0x0/700x500/photo/2020/07/20/3102489909.jpg" alt="Instalasi Audio Mobil" class="w-full h-56 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Custom Sound System Toyota Avanza</h3>
+            <p class="text-gray-600 text-sm">Full installation dengan amplifier dan subwoofer</p>
+          </div>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJkGr-zHVkV-cbHOKLTmEJk56ZawzwHch1hg&s" alt="Head Unit Mobil" class="w-full h-56 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Upgrade Head Unit Honda Jazz</h3>
+            <p class="text-gray-600 text-sm">Touchscreen double DIN dengan Apple CarPlay</p>
+          </div>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+          <img src="https://img.cintamobil.com/2019/07/13/ZXn5Pos1/jenis-speaker-mobil-4-d988.jpg" alt="Speaker Mobil" class="w-full h-56 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Speaker Upgrade Suzuki Ertiga</h3>
+            <p class="text-gray-600 text-sm">Component speaker depan dan coaxial belakang</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Pertanyaan Umum</h2>
+        <p class="text-gray-600">Temukan jawaban atas pertanyaan yang sering diajukan</p>
+      </div>
+      <div class="space-y-4">
+        <div class="border border-gray-200 rounded-lg p-4">
+          <button class="flex justify-between items-center w-full text-left font-semibold">
+            <span>Berapa lama waktu instalasi audio mobil?</span>
+            <i class="fas fa-chevron-down text-primary"></i>
+          </button>
+          <div class="mt-2 text-gray-600">
+            Waktu instalasi bervariasi tergantung kompleksitas sistem yang dipasang. Untuk instalasi basic biasanya memakan waktu 2-3 jam, sedangkan untuk custom system bisa memakan waktu 1-2 hari.
+          </div>
+        </div>
+        <div class="border border-gray-200 rounded-lg p-4">
+          <button class="flex justify-between items-center w-full text-left font-semibold">
+            <span>Apakah garansi termasuk komponen dan jasa?</span>
+            <i class="fas fa-chevron-down text-primary"></i>
+          </button>
+          <div class="mt-2 text-gray-600">
+            Ya, garansi kami mencakup both parts and labor. Komponen yang kami pasang memiliki garansi tersendiri dari manufacturer, dan jasa instalasi kami berikan garansi hingga 1 tahun.
+          </div>
+        </div>
+        <div class="border border-gray-200 rounded-lg p-4">
+          <button class="flex justify-between items-center w-full text-left font-semibold">
+            <span>Apakah instalasi audio会影响 warranty kendaraan?</span>
+            <i class="fas fa-chevron-down text-primary"></i>
+          </button>
+          <div class="mt-2 text-gray-600">
+            Instalasi yang dilakukan secara profesional tidak akan mempengaruhi warranty kendaraan selama tidak merusak sistem elektrikal asli kendaraan. Kami menjamin instalasi kami aman dan tidak mengganggu sistem原有 mobil.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-primary text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">Siap Meningkatkan Pengalaman Berkendara Anda?</h2>
+      <p class="text-lg mb-8 max-w-2xl mx-auto">Konsultasi gratis dengan ahli audio kami untuk mendapatkan solusi terbaik sesuai kebutuhan dan budget Anda</p>
+      <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20konsultasi%20audio%20mobil" target="_blank" class="inline-block bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-semibold shadow-lg transition duration-300">
+        <i class="fab fa-whatsapp mr-2"></i> Hubungi via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">Hubungi Kami</h2>
+        <p class="text-gray-600">Kunjungi workshop kami atau hubungi melalui kontak berikut</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <div class="mb-8">
+            <h3 class="text-xl font-semibold mb-4">Informasi Kontak</h3>
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-3">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <p class="font-semibold">Alamat Workshop</p>
+                  <p class="text-gray-600">Jl. Contoh Alamat No. 123, Jakarta Selatan, DKI Jakarta</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-3">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <p class="font-semibold">Telepon</p>
+                  <p class="text-gray-600">(021) 12345678</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-3">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+                <div>
+                  <p class="font-semibold">WhatsApp</p>
+                  <p class="text-gray-600">0812-3456-7890</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-3">
+                  <i class="far fa-clock"></i>
+                </div>
+                <div>
+                  <p class="font-semibold">Jam Operasional</p>
+                  <p class="text-gray-600">Senin - Sabtu: 09.00 - 18.00 WIB</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="bg-white p-6 rounded-2xl shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Lokasi Workshop</h3>
+            <div class="aspect-w-16 aspect-h-9">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.81956135063955!3d-6.194741395493371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5397167e8dd%3A0x3e2b3d17287e1c23!2sMonas!5e0!3m2!1sid!2sid!4v1675407730144!5m2!1sid!2sid" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">AUDIO<span class="text-secondary">MOBIL</span></h3>
+          <p class="text-gray-400 mb-4">Spesialis audio mobil terpercaya sejak 2015. Memberikan layanan terbaik dengan kualitas premium.</p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Layanan</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Pemasangan Audio</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Custom Sound System</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Perbaikan Audio</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Sound Proofing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Tautan Cepat</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Tentang Kami</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Karir</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Newsletter</h4>
+          <p class="text-gray-400 mb-4">Berlangganan newsletter untuk mendapatkan promo dan tips audio mobil.</p>
+          <form class="flex">
+            <input type="email" placeholder="Email Anda" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+            <button type="submit" class="bg-primary hover:bg-blue-700 px-4 py-2 rounded-r-lg transition"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>© 2025 Audio Mobil Specialist. All rights reserved.</p>
+        <p class="text-sm mt-2">Developed by <a href="https://mhteams.my.id" target="_blank" class="text-primary hover:underline">MHTeams</a></p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/6281234567890" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Sticky nav background change
+    window.addEventListener('scroll', function() {
+      const nav = document.querySelector('.sticky-nav');
+      if (window.scrollY > 50) {
+        nav.classList.add('shadow-lg');
+      } else {
+        nav.classList.remove('shadow-lg');
+      }
+    });
+
+    // FAQ accordion
+    const faqItems = document.querySelectorAll('#faq button');
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const content = item.nextElementSibling;
+        content.classList.toggle('hidden');
+        const icon = item.querySelector('i');
+        icon.classList.toggle('fa-chevron-down');
+        icon.classList.toggle('fa-chevron-up');
+      });
+    });
+  </script>
+</body>
+</html>
